@@ -1,0 +1,1 @@
+const fs=require('fs');for(const f of fs.readdirSync('/input')){if(f.endsWith('.in')){let s=fs.readFileSync('/input/'+f,'utf8').trim(),o='',i=0;while(i<s.length){let j=i;while(j<s.length&&s[j]==s[i])j++;o+=(j-i)+s[i];i=j}fs.mkdirSync('/output',{recursive:true});fs.writeFileSync('/output/'+f.replace('.in','.out'),o)}}
